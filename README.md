@@ -141,7 +141,6 @@ This vulnerability assessment project provided hands-on experience with:
 - Technical report writing and documentation
 - Remediation planning and prioritization
 - Cybersecurity best practices implementation
-
 ## 👤 Author
 
 **Vijjada Prem Sai**  
@@ -153,4 +152,3 @@ GD Goenka University
 
 
 
-*This assessment was conducted as part of the educational internship program and demonstrates practical cybersecurity skills development.*
